@@ -38,6 +38,7 @@ class Ride{
 
         MiniRide mini;
         PrimeRide prime;
+        
 
         ride=&mini;
         ride->rideType();
